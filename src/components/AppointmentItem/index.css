@@ -1,0 +1,90 @@
+.appointment-item {
+  width: 100%;
+  border: 1px solid #b5b7c4;
+  border-radius: 12px;
+  padding: 18px;
+  list-style-type: none;
+  background-color: #d9e4dd;
+}
+.appointment-header{
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-start;
+   
+   
+}
+.appointment-title {
+  color: #171f46;
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+.appointment-date {
+  color: #2b3138;
+  font-size: 14px;
+  margin: 0;
+}
+.star-button,
+.delete-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+ 
+}
+.star-image,
+.delete-img {
+  width: 30px;
+  height: 30px;
+}
+
+@media screen and (min-width: 576px) {
+  .appointment-item {
+    width: 100%;
+  }
+ 
+}
+
+
+@media screen and (min-width: 768px) {
+  .appointment-item {
+    width: 48%;
+  }
+
+  .appointment-title {
+    font-size: 20px;
+  }
+
+  .appointment-date {
+    font-size: 15px;
+  }
+}
+
+
+
+@media screen and (min-width: 992px) {
+  .appointment-item {
+    width: 31%;
+  }
+}
+
+
+@media screen and (min-width: 1200px) {
+  .appointment-item {
+    width: 31%;
+  }
+
+  .appointment-title {
+    font-size: 22px;
+  }
+
+  .appointment-date {
+    font-size: 16px;
+  }
+
+  .star-image,
+  .delete-img {
+    width: 24px;
+    height: 24px;
+  }
+}

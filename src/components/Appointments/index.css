@@ -1,0 +1,137 @@
+.app-container{
+    min-height:100vh;
+     background-image: linear-gradient(to bottom, #fbc7d4, #9796f0);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     padding: 20px;
+      font-family: 'Roboto', sans-serif;
+}
+.appointments-container{
+    width:100%;
+    background-color: white;
+    max-width: 1100px;
+    border-radius: 18px;
+    padding: 30px;
+}
+.top-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    
+}
+.form-container{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.heading {
+  color: #171f46;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+label {
+  color: #7e858e;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.input{
+    width:100%;
+    padding:9px;
+    border: 1px solid #b5b7c4;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    outline: none;
+    font-size: 15px;
+    
+}
+.add-button{
+    width:90px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: #8b5cf6;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+}
+.appointments-image{
+    width: 45%;
+    max-width:420px;
+    height: auto;
+}
+.appointments-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+hr{
+    border: 1px solid #b5b7c4;
+    margin: 30px 0px;
+}
+.appointments-heading{
+    color: #171f46;
+    font-size: 24px;
+}
+.starred-button {
+  border: 1px solid #9897f0;
+  background: transparent;
+  color: #5c5aeb;
+  border-radius: 20px;
+  padding: 8px 18px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.active {
+  background-color: #2926cf;
+  color: #ffffff;
+}
+.appointments-list{
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    padding:0;
+     margin-top: 25px;
+     gap:20px;
+
+}
+/* Mobile View */
+
+@media screen and (max-width: 767px) {
+  .top-section {
+    display:flex;
+    flex-direction: column; 
+  }
+  .appointments-container {
+    width: 90%;
+  }
+  .heading{
+    font-size: 20px;
+  }
+
+  .appointments-image {
+    width: 80%;
+    
+  }
+  .form-container {
+    width: 100%;
+  }
+  .appointments-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .appointments-heading{
+    font-size: 15px;
+    margin: 0;
+  }
+  .starred-button {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+}
